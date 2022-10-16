@@ -15,7 +15,7 @@ GatewayIntentBits.GuildPresences
   ```
 
 ```js
-const { WelcomeCard, GodByeCard }=require(`diacord-virus24`)
+const { WelcomeCard }=require(`diacord-virus24`)
 client.on('messageCreate', async message => {
 	if (message.content === 'P') {
   //to get online/offline ....
@@ -26,7 +26,7 @@ let guild = message.guild
 offlineUsers = message.guild.members.cache.filter(member => member.presence  ===  "offline").size,
   Bots = message.guild.members.cache.filter(member => member.user.bot).size
       
-let image = await new GodByeCard()
+let image = await new WelcomeCard()
 .setAddon("background-image", false) //hide and show background image 
   //print user Avatar 
 .setAvatar(message.author.displayAvatarURL({extension: 'jpg'})) 
@@ -46,11 +46,11 @@ let image = await new GodByeCard()
   .setOffline(offlineUsers)
   .setBots(Bots)
   //change godbye text required [string , less than 100 characters]
-  .setText("god-bye", "hNWHmMX4yzU7e5bjba9DT9VqC4znx1tollrhZJ6uWG2s46fjAPiPUh \n dzCEl9S9KJCnqr8UeWKEOquMJppnEspq7bGYgSq4rtrdPLgsgsggsgshsgs") 
+  .setText("Welcome", "hNWHmMX4yzU7e5bjba9DT9VqC4znx1tollrhZJ6uWG2s46fjAPiPUh \n dzCEl9S9KJCnqr8UeWKEOquMJppnEspq7bGYgSq4rtrdPLgsgsggsgshsgs") 
   //change background image required [string, extensions (png,jpg,jpeg)]
 //.setBackground()
 .toAttachment();
-const attachment = new AttachmentBuilder(image.toBuffer(), { name: 'godbye.png' });
+const attachment = new AttachmentBuilder(image.toBuffer(), { name: 'welcome.png' });
 		message.channel.send({ files: [attachment] });
   }
 });
@@ -59,7 +59,7 @@ const attachment = new AttachmentBuilder(image.toBuffer(), { name: 'godbye.png' 
   #### Text 
   
   ```js
-  .setText(`key :`"god-bye", `value :` "your text goes her")
+  .setText(`key :`"welcome", `value :` "your text goes her")
   ```
   #### addOn = requires=>Boolean
 ```js
