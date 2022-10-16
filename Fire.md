@@ -1,11 +1,12 @@
+# included user avatar converters 
 
-# Fire Card
+<h1> Fire </h1>
 
+* Output
+![Fire](https://media.discordapp.net/attachments/1026208224036261939/1031258331345604719/Fire.gif)
 
+<span style= "color: red;"> this an amazing filter for your avatar and very eslasy making <hr /> For Example:  </span>
 
-
-<h2> Make sure this card didnt need `toBuffer()` because its alredy declared if you add it it will returns an `png` image not `gif` </h2>
-<h1> Example </h1>
 
 ```js
 const { FireCard } = require("discord-virus24")
@@ -20,3 +21,5 @@ const attachment = new AttachmentBuilder(image, { name: 'Fire.gif' });
   }
 });
 ```
+
+<h2> Make sure this card didnt need `toBuffer()` because its alredy declared if you add it it will returns an `png` image not `gif` </h2>
