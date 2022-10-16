@@ -71,8 +71,8 @@ const attachment = new AttachmentBuilder(image.toBuffer(), { name: 'welcome.png'
 .setColor(`key :`"background", `value :`"your color")
 .setColor(`key :`"username-box", `value :`"your color")
 .setColor(`key :`"username",`value :` "your color")
-.setColor(`key :`"god-bye-box",`value :` "your color")
-.setColor(`key :`"god-bye-text",`value :` "your color")
+.setColor(`key :`"welcome-box",`value :` "your color")
+.setColor(`key :`"welcome-text",`value :` "your color")
 .setColor(`key :`"info-box",`value :` "your color")
 .setColor(`key :`"info-text",`value :` "your color")
 
