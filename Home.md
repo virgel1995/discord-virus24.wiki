@@ -2,8 +2,9 @@
 
 #  Wiki Map 
 ### 
-* [Profile Card](/profile)  
-* [Welcome Card](/welcome)
+* [Npm](https://www.npmjs.com/package/discord-virus24)  
+* [YARN](https://yarnpkg.com/package/discord-virus24)
 * [Goodbye Card](/goodbye)
+
 
 
